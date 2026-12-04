@@ -1,0 +1,16 @@
+[
+  {
+    "questions": [
+      "What are your hours?",
+      "When are you open?"
+    ],
+    "answer": "Our fictional shop is open Monday through Friday, 9 AM to 5 PM."
+  },
+  {
+    "questions": [
+      "Do you take appointments?",
+      "Can I book an appointment?"
+    ],
+    "answer": "Please contact the shop directly to request an appointment."
+  }
+]
